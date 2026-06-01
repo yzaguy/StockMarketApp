@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# uv / virtualenv
+.venv/
+
+# Streamlit runtime logs
+streamlit.log
+streamlit.err
+
+# Personal financial data — keep real holdings / transaction exports out of git
+*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
