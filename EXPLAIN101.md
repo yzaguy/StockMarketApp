@@ -28,7 +28,7 @@ You had two spreadsheets:
 1. **A snapshot** — "here's what I own *right now*" (quantities and what you
    paid on average).
 2. **A transaction history** — "here's everything that happened since the start
-   of 2025" (dividends, a stock split, some options trades).
+   of 2025" (dividends, a stock split, some options trades). Because I dont have any data priot to 2025.
 
 On their own, each is just a wall of numbers. The app **combines them**, looks
 up **today's real market prices** from the internet, and answers questions like:
